@@ -3,9 +3,9 @@
 Sistema de matrícula de alunos para uma academia, desenvolvido em **Java** como parte dos meus estudos.
 O projeto evolui versão por versão, do terminal até uma aplicação Full Stack.
 
-## 📌 Versão atual: v1
+## 📌 Versão atual: v2
 
-Simula a matrícula de **um aluno**: escolha do plano, aplicação de descontos e resumo com os valores do contrato.
+Matricula **vários alunos** seguidos. Dados inválidos (idade ou plano) cancelam só aquela matrícula, sem encerrar o sistema. Ao sair, mostra o **relatório do dia** com o número de matrículas e o faturamento total.
 
 ### Regras de negócio
 - **R1:** idade mínima de 14 anos
@@ -15,6 +15,8 @@ Simula a matrícula de **um aluno**: escolha do plano, aplicação de descontos 
 - **R5:** taxa de matrícula de R$ 30 (plano anual é isento)
 
 ### Exemplo de execução
+
+Resumo de cada matrícula:
 ```
 ===== RESUMO DA MATRÍCULA =====
 Aluno: Kaiky Pieper
@@ -28,6 +30,14 @@ Total do contrato: R$ 480,00
 ===============================
 ```
 
+Ao encerrar o dia:
+```
+===== RELATÓRIO DO DIA =====
+Matrículas realizadas: 3
+Faturamento total: R$ 1974,00
+============================
+```
+
 ## 🛠️ Tecnologias
 - Java 25
 - IntelliJ IDEA
@@ -39,7 +49,7 @@ Total do contrato: R$ 480,00
 
 ## 🗺️ Próximas versões
 - [x] **v1:** matrícula de um aluno
-- [ ] **v2:** menu para matricular vários alunos, com relatório do dia
+- [x] **v2:** menu para matricular vários alunos, com relatório do dia
 - [ ] **v3:** código organizado em métodos
 - [ ] **v4:** Orientação a Objetos (classes `Aluno`, `Plano`, `Matricula`)
 - [ ] **v5:** banco de dados com PostgreSQL
